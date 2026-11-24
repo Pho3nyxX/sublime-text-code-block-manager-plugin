@@ -42,12 +42,12 @@ A Sublime Text plugin that allows you to turn selected sections of text into cod
 ## Installation
 
 1. Download or clone this repository.
-2. In Sublime Text, select Preferences → Browse Packages.
-3. Open the User directory.
-4. Copy the following files into the User directory:
-    - code_block_manager.py
-    - CodeBlockManager.sublime-commands
-    - CodeBlockManager.sublime-color-scheme
+2. In Sublime Text, select **Preferences → Browse Packages**.
+3. Open the `User` directory.
+4. Copy the following files into the `User` directory:
+    - `code_block_manager.py`
+    - `CodeBlockManager.sublime-commands`
+    - `CodeBlockManager.sublime-color-scheme`
 5. Restart Sublime Text.
 
 ## Usage
