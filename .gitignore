@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*.sublime-workspace
+*.tmp
+code_blocks.json
+GeneratedCodeBlocks.sublime-syntax
+*.codeblocks.json
+*.codeblocks.v2.json

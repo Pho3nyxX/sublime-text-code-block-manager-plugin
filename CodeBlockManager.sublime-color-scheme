@@ -1,0 +1,62 @@
+{
+    "name": "Code Block Manager",
+    "extends": "Packages/Color Scheme - Default/Mariana.sublime-color-scheme",
+    "rules": [
+        {
+            "name": "Code Block Background",
+            "scope": "meta.embedded.code",
+            "background": "#606060"
+        },
+        {
+            "name": "Code Block Keywords",
+            "scope": "keyword",
+            "foreground": "#C792EA"
+        },
+        {
+            "name": "Code Block Classes",
+            "scope": "entity.name.class",
+            "foreground": "#82AAFF"
+        },
+        {
+            "name": "Code Block Strings",
+            "scope": "string",
+            "foreground": "#C3E88D"
+        },
+        {
+            "name": "Code Block Variables",
+            "scope": "variable",
+            "foreground": "#FFFFFF"
+        },
+        {
+            "name": "Code Block Numbers",
+            "scope": "constant.numeric",
+            "foreground": "#F78C6C"
+        },
+        {
+            "name": "Code Block Comments",
+            "scope": "comment",
+            "foreground": "#697098",
+            "font_style": "italic"
+        },
+        {
+            "name": "Code Block Objects",
+            "scope": "support.type.object",
+            "foreground": "#82AAFF"
+        },
+        {
+            "name": "Code Block Functions",
+            "scope": "support.function",
+            "foreground": "#C792EA"
+        },
+        {
+            "name": "C# Modifiers",
+            "scope": "storage.modifier.cs",
+            "foreground": "#C792EA"
+        },
+        {
+            "name": "XML Tag Names",
+            "scope": "entity.name.tag.localname.xml",
+            "foreground": "#82AAFF"
+        }
+    ]
+}

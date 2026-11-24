@@ -1,0 +1,18 @@
+[
+    {
+        "caption": "Create Code Block",
+        "command": "create_code_block"
+    },
+    {
+        "caption": "Extend Code Block",
+        "command": "extend_code_block"
+    },
+    {
+        "caption": "Change Code Block Language",
+        "command": "change_code_block_language"
+    },
+    {
+        "caption": "Remove Code Block",
+        "command": "remove_code_block"
+    }
+]
